@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "risveglia": {
+      "type": "http",
+      "url": "https://app.risveglia.it/mcp/ufficiale"
+    }
+  }
+}

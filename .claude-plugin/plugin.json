@@ -1,0 +1,22 @@
+{
+  "name": "risveglia",
+  "version": "0.1.0",
+  "description": "RisveglIA for WhatsApp Business Platform: search and cite your business WhatsApp chats, draft replies, reminders, deals and template campaigns, with explicit confirmation before anything reaches real people. / Cerca e cita le chat WhatsApp Business della tua attività, prepara risposte, promemoria e campagne con conferma esplicita prima di ogni invio.",
+  "author": {
+    "name": "Ivan Lao",
+    "email": "assistenza@risveglia.it",
+    "url": "https://risveglia.it"
+  },
+  "homepage": "https://risveglia.it/integrazioni/mcp",
+  "repository": "https://github.com/IvanLaoMarketing/risveglia-plugin",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business",
+    "shared-inbox",
+    "crm",
+    "customer-support",
+    "italian"
+  ],
+  "privacyPolicyUrl": "https://risveglia.it/privacy"
+}
