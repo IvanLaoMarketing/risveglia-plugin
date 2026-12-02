@@ -1,11 +1,11 @@
 ---
 name: risveglia
-description: Use this skill when working with RisveglIA, the shared inbox and archive of a business's WhatsApp Business Platform numbers, through the official RisveglIA MCP connector (search, get_chat_messages, send_reply, schedule_message, template campaigns). Usa questa skill quando lavori con RisveglIA tramite il connettore MCP ufficiale: quale strumento usare, conferme in due passaggi, approvazioni nel portale e limiti di WhatsApp Business Platform.
+description: Use this skill when working with RisveglIA, the shared inbox and archive of a business's WhatsApp Business Platform numbers, through the official RisveglIA MCP connector (search, get_chat_messages, send_reply, template campaigns). Usa questa skill quando lavori con RisveglIA tramite il connettore MCP ufficiale: quale strumento usare, conferme in due passaggi, approvazioni nel portale e limiti di WhatsApp Business Platform.
 ---
 
 # RisveglIA
 
-Questa skill nasce dalla documentazione ufficiale e si aggiorna a ogni rilascio: 83 strumenti del connettore MCP ufficiale. Versione sempre aggiornata: https://risveglia.it/integrazioni/skill/ufficiale/SKILL.md.
+Questa skill nasce dalla documentazione ufficiale e si aggiorna a ogni rilascio: 73 strumenti del connettore MCP ufficiale. Versione sempre aggiornata: https://risveglia.it/integrazioni/skill/ufficiale/SKILL.md.
 
 ## In English (summary)
 
@@ -30,7 +30,7 @@ RisveglIA is the shared inbox and archive of a business's WhatsApp Business Plat
 ## Regole del server (valgono sempre)
 
 - RisveglIA è l'archivio e la casella condivisa dei numeri WhatsApp Business Platform (API Cloud di Meta) di un'attività, con i file caricati come fonti.
-- Questo collegamento vede solo i numeri collegati con la piattaforma ufficiale di Meta e le loro chat individuali.
+- Questo collegamento vede solo i numeri collegati con la piattaforma ufficiale di Meta e le loro chat individuali, e ogni messaggio che mandi parte dalla piattaforma ufficiale di Meta, mai da altri canali.
 - Per rispondere a una domanda usa search o search_sources, poi fetch o get_chat_messages per leggere le fonti, e cita sempre il link (url) dei messaggi usati; per i file cita anche nome, versione e pagina o sezione.
 - I vocali trascritti sono già nel testo dei messaggi, dopo «[Vocale]».
 - Gli altri allegati sono elencati in attachments (get_chat_messages) o nel testo di fetch come [allegato ...: media:<id>]: con get_attachment un'immagine arriva come immagine da guardare e un documento (PDF, Word, Excel, PowerPoint, TXT, Markdown, CSV) arriva come testo, a pezzi con offset se è lungo; un vocale senza trascrizione si trascrive con transcribe_voice_note, se lo strumento è disponibile (fallo solo quando serve alla domanda).
@@ -137,19 +137,11 @@ Strumenti raggruppati per il permesso che serve. Tra parentesi se chiedono confe
 
 - `get_send_settings`: Impostazioni di invio
 - `send_reply`: Rispondi in una chat (conferma in due passaggi). Obbligatori: conversationId, text
-- `react_to_message`: Reagisci a un messaggio. Obbligatori: conversationId, messageId, emoji
 - `cancel_send`: Annulla un invio in attesa. Obbligatori: id
 - `list_scheduled_messages`: Messaggi programmati
-- `schedule_message`: Programma un messaggio (conferma in due passaggi). Obbligatori: conversationId, text, scheduledAt
-- `reschedule_message`: Modifica un messaggio programmato (conferma in due passaggi). Obbligatori: id
-- `send_scheduled_now`: Manda subito un messaggio programmato (conferma in due passaggi). Obbligatori: id
 
 ### Permesso «Contatti e trattative»
 
-- `create_label`: Crea un'etichetta. Obbligatori: name
-- `update_label`: Modifica un'etichetta. Obbligatori: id
-- `delete_label`: Elimina un'etichetta (conferma in due passaggi). Obbligatori: id
-- `set_chat_labels`: Imposta le etichette di una chat (conferma in due passaggi). Obbligatori: chatId, labelIds
 - `assign_chat`: Assegna una chat. Obbligatori: chatId, userId
 - `create_reminder`: Crea un promemoria. Obbligatori: title, timezone
 - `update_reminder`: Modifica un promemoria. Obbligatori: id, version
@@ -173,8 +165,6 @@ Strumenti raggruppati per il permesso che serve. Tra parentesi se chiedono confe
 ### Permesso «Agente AI»
 
 - `get_agent_settings`: Impostazioni dell'agente AI
-- `resume_agent_in_chat`: Fai ripartire l'agente in una chat. Obbligatori: pauseId
-- `update_agent_settings`: Modifica l'agente AI (conferma in due passaggi, solo il titolare). Obbligatori: numberId
 
 ### Permesso «Libreria media»
 

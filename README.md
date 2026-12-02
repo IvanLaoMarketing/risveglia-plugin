@@ -1,6 +1,6 @@
-# RisveglIA for Claude and ChatGPT
+# RisveglIA for ChatGPT
 
-Official RisveglIA plugin: it connects your business's WhatsApp Business Platform archive and shared inbox to your AI assistant, and teaches the assistant how to use it safely.
+Official RisveglIA plugin for ChatGPT: it connects your business's WhatsApp Business Platform archive and shared inbox to your AI assistant, and teaches the assistant how to use it safely.
 
 ## What it contains
 
