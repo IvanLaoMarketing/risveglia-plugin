@@ -1,15 +1,15 @@
-# RisveglIA for Claude and ChatGPT
+# RisveglIA for Claude
 
-Official RisveglIA plugin: it connects your business's WhatsApp Business Platform archive and shared inbox to your AI assistant, and teaches the assistant how to use it safely.
+Official RisveglIA plugin for Claude: it connects your business's WhatsApp archive and shared inbox to Claude, and teaches Claude how to use it safely.
 
 ## What it contains
 
-- Official MCP connector `https://app.risveglia.it/mcp/ufficiale` (OAuth sign-in through the RisveglIA portal). It only sees numbers connected through WhatsApp Business Platform (Meta Cloud API) and their one-to-one chats.
-- Skill `risveglia`: which tool to use for each request, two-step confirmations, approvals in the portal, WhatsApp Business Platform limits.
+- MCP connector `https://app.risveglia.it/mcp/claude` (OAuth sign-in through the RisveglIA portal), with all RisveglIA features except AI image and video generation.
+- Skill `risveglia`: which tool to use for each request, two-step confirmations, approvals in the portal, limits.
 
 ## Requirements
 
-An active RisveglIA account with at least one number connected through WhatsApp Business Platform. On first use the assistant opens the RisveglIA sign-in page, where you choose what it may read and do.
+An active RisveglIA account with at least one connected WhatsApp number. On first use Claude opens the RisveglIA sign-in page, where you choose what it may read and do.
 
 ## Examples
 
@@ -25,14 +25,16 @@ Every action that reaches real people asks for explicit confirmation first. Acti
 - Privacy: https://risveglia.it/privacy
 - Terms: https://risveglia.it/termini
 
+The ChatGPT version (WhatsApp Business Platform only) is on the `chatgpt` branch.
+
 ---
 
 ## In italiano
 
-Plugin ufficiale di RisveglIA: collega a Claude o ChatGPT l'archivio e la casella condivisa dei numeri WhatsApp Business Platform della tua attività e insegna all'assistente come usarli in sicurezza.
+Plugin ufficiale di RisveglIA per Claude: collega a Claude l'archivio e la casella condivisa delle chat WhatsApp della tua attività e gli insegna come usarli in sicurezza.
 
-- Connettore MCP ufficiale `https://app.risveglia.it/mcp/ufficiale`, con accesso OAuth dal portale RisveglIA: vede solo i numeri collegati con WhatsApp Business Platform e le loro chat individuali.
-- Skill `risveglia`: quale strumento usare, conferme in due passaggi, approvazioni nel portale, limiti di WhatsApp Business Platform.
+- Connettore MCP `https://app.risveglia.it/mcp/claude`, con accesso OAuth dal portale RisveglIA: tutte le funzioni di RisveglIA tranne la generazione di immagini e video con l'AI.
+- Skill `risveglia`: quale strumento usare, conferme in due passaggi, approvazioni nel portale, limiti.
 
 Esempi: «Cosa mi ha chiesto Mario Rossi su WhatsApp la settimana scorsa? Citami i messaggi.», «Quali chat aspettano una mia risposta da più di due giorni?», «Prepara un promemoria per richiamare il cliente della chat di ieri sul preventivo.»
 
