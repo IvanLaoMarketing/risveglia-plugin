@@ -1,6 +1,6 @@
 ---
 name: risveglia
-description: Use this skill when working with RisveglIA, the archive and shared inbox of a business's WhatsApp chats, through the RisveglIA MCP connector (search, get_chat_messages, send_reply, schedule_message, reminders, deals, groups, campaigns, posts). Usa questa skill quando lavori con RisveglIA tramite il connettore MCP: quale strumento usare, conferme in due passaggi, approvazioni nel portale e limiti.
+description: "Use this skill when working with RisveglIA, the archive and shared inbox of a business's WhatsApp chats, through the RisveglIA MCP connector (search, get_chat_messages, send_reply, schedule_message, reminders, deals, groups, campaigns, posts). Usa questa skill quando lavori con RisveglIA tramite il connettore MCP: quale strumento usare, conferme in due passaggi, approvazioni nel portale e limiti."
 ---
 
 # RisveglIA
