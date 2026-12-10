@@ -5,7 +5,7 @@ description: Use this skill when working with RisveglIA, the archive and shared 
 
 # RisveglIA
 
-Questa skill nasce dalla documentazione ufficiale e si aggiorna a ogni rilascio: 137 strumenti del connettore MCP. Versione sempre aggiornata: https://risveglia.it/integrazioni/skill/claude/SKILL.md.
+Questa skill nasce dalla documentazione ufficiale e si aggiorna a ogni rilascio: 138 strumenti del connettore MCP. Versione sempre aggiornata: https://risveglia.it/integrazioni/skill/claude/SKILL.md.
 
 ## In English (summary)
 
@@ -224,6 +224,7 @@ Strumenti raggruppati per il permesso che serve. Tra parentesi se chiedono confe
 - `update_post_draft`: Modifica una pubblicazione (approvazione nel portale). Obbligatori: id, numberId, title
 - `set_post_state`: Pausa o annullo di una pubblicazione. Obbligatori: id, azione
 - `delete_post`: Elimina una bozza di pubblicazione (conferma in due passaggi). Obbligatori: id
+- `set_member_availability`: Segna presenza o assenza. Obbligatori: userId, away
 
 ### Permesso «Agente AI»
 
