@@ -1,8 +1,8 @@
 {
   "name": "risveglia",
   "displayName": "RisveglIA",
-  "version": "0.2.3",
-  "description": "RisveglIA for WhatsApp: search and cite your business WhatsApp chats, reply, schedule messages, manage reminders, deals, groups, campaigns and posts, with explicit confirmation before anything reaches real people. / Cerca e cita le chat WhatsApp della tua attività, rispondi, programma messaggi, gestisci promemoria, trattative, gruppi e campagne, con conferma esplicita prima di ogni invio.",
+  "version": "0.2.4",
+  "description": "RisveglIA for WhatsApp Business Platform: search and cite the chats of your business numbers, reply through the official API, manage reminders, deals, quick replies and template campaigns, with explicit confirmation before anything reaches real people. / Cerca e cita le chat dei numeri WhatsApp Business Platform della tua attività, rispondi tramite l'API ufficiale, gestisci promemoria, trattative, risposte rapide e campagne con modelli, con conferma esplicita prima di ogni invio.",
   "author": {
     "name": "Ivan Lao",
     "email": "assistenza@risveglia.it",

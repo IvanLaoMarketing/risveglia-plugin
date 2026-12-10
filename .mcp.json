@@ -2,7 +2,7 @@
   "mcpServers": {
     "risveglia": {
       "type": "http",
-      "url": "https://app.risveglia.it/mcp/claude"
+      "url": "https://app.risveglia.it/mcp/ufficiale"
     }
   }
 }
